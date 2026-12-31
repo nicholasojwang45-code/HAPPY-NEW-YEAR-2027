@@ -1,0 +1,351 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#080d18">
+    <meta name="description" content="A special personalised Happy New Year 2027 celebration from Nicholas.">
+
+    <title>New Year Magic 2027 | A Special Greeting</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- WELCOME / NAME ENTRY SCREEN -->
+    <section id="welcomeScreen" class="welcome-screen">
+
+        <video class="welcome-video" autoplay muted loop playsinline>
+            <source src="assets/videos/welcome-background.mp4" type="video/mp4">
+        </video>
+
+        <div class="welcome-overlay"></div>
+
+        <div class="welcome-content">
+
+            <div class="welcome-icon">✨</div>
+
+            <p class="welcome-small">A NEW YEAR. A NEW BEGINNING.</p>
+
+            <h1>Welcome to 2027</h1>
+
+            <p class="welcome-description">
+                Before we begin, let's make this celebration personal.
+                Enter your name below.
+            </p>
+
+            <form id="nameForm" class="name-form">
+
+                <label for="visitorName">Your name</label>
+
+                <input
+                    type="text"
+                    id="visitorName"
+                    placeholder="Enter your name here..."
+                    maxlength="40"
+                    autocomplete="given-name"
+                    required
+                >
+
+                <button type="submit" id="enterCelebration">
+                    Enter Celebration <span>✨</span>
+                </button>
+
+            </form>
+
+            <p class="welcome-footer">
+                A special New Year greeting prepared by Nicholas.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         NEW YEAR COUNTDOWN SCREEN
+         Added without changing the original layout
+    =========================================== -->
+
+    <section id="countdownScreen" class="countdown-screen hidden">
+
+        <div class="countdown-background"></div>
+
+        <div class="countdown-overlay"></div>
+
+        <!-- Countdown fireworks -->
+        <div id="countdownFireworks" class="countdown-fireworks"></div>
+
+        <div class="countdown-content">
+
+            <p class="countdown-small-text">
+                ✨ GET READY FOR A NEW BEGINNING ✨
+            </p>
+
+            <!-- Year display -->
+            <div class="countdown-year-wrapper">
+
+                <h1 id="countdownYear" class="countdown-year">
+                    2026
+                </h1>
+
+            </div>
+
+            <!-- Day -->
+            <h2 id="countdownDay" class="countdown-day">
+                Thursday
+            </h2>
+
+            <!-- Clock -->
+            <div id="countdownClock" class="countdown-clock">
+                23:59:57
+            </div>
+
+            <p class="countdown-message">
+                Something beautiful is about to begin...
+            </p>
+
+            <!-- Countdown progress -->
+            <div class="countdown-progress">
+
+                <div id="countdownProgressBar"></div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MAIN CELEBRATION PAGE -->
+    <main id="mainPage" class="main-page hidden">
+
+        <!-- MAIN BACKGROUND VIDEO -->
+        <video id="backgroundVideo" class="background-video"
+               autoplay muted loop playsinline preload="auto">
+
+            <source src="assets/videos/celebration-background.mp4" type="video/mp4">
+
+        </video>
+
+        <div class="video-overlay"></div>
+
+        <!-- DECORATIVE BACKGROUND -->
+        <div class="background-glow"></div>
+
+        <!-- ANIMATION CONTAINERS -->
+        <div id="flowers-container"></div>
+        <div id="petals-container"></div>
+        <div id="fireworks-container"></div>
+        <div id="confetti-container"></div>
+
+        <!-- MAIN CONTENT -->
+        <section class="celebration">
+
+            <div class="top-label">
+                <span class="status-dot"></span>
+                A SPECIAL CELEBRATION FOR YOU
+            </div>
+
+            <p class="welcome-label">
+                Hello, <span id="recipient">Friend</span>!
+            </p>
+
+            <h1 class="year">2027</h1>
+
+            <div class="year-decoration"></div>
+
+            <h2 class="main-heading">
+                Happy New Year!
+            </h2>
+
+            <p class="main-subheading">
+                May this new year bring you happiness,
+                progress and wonderful opportunities.
+            </p>
+
+            <!-- PERSONAL GREETING -->
+            <div class="greeting-card">
+
+                <div class="greeting-icon">🎉</div>
+
+                <h3>
+                    Dear <span id="greetingName">Friend</span>,
+                </h3>
+
+                <p>
+                    As we welcome 2027, I wish you a year filled
+                    with good health, success, memorable moments
+                    and new achievements.
+                </p>
+
+                <p>
+                    May every new day bring fresh opportunities,
+                    renewed motivation and reasons to smile.
+                    Keep believing in yourself and make this year count!
+                </p>
+
+                <div class="signature">
+                    Wishing you a Happy New Year!
+                    <span>From Nicholas ✨</span>
+                </div>
+
+            </div>
+
+            <!-- SURPRISE MESSAGE -->
+            <button id="surpriseBtn" class="surprise-button">
+                🎁 Discover Your New Year Message
+            </button>
+
+            <div id="surpriseMessage" class="surprise-message hidden">
+
+                <div class="surprise-symbol">🌟</div>
+
+                <h3>A Fresh Chapter Begins!</h3>
+
+                <p>
+                    <span id="surpriseName">Friend</span>,
+                    remember that every new year is another opportunity
+                    to learn, grow, achieve your goals and create
+                    beautiful memories.
+                </p>
+
+                <p>
+                    Make 2027 a year worth remembering!
+                </p>
+
+            </div>
+
+            <!-- DIGITAL GREETING LETTER -->
+            <section class="letter-section">
+
+                <h2>A Special New Year Note</h2>
+
+                <p class="letter-intro">
+                    There is a little message waiting for you.
+                </p>
+
+                <div id="envelopeWrapper" class="envelope-wrapper">
+
+                    <div class="envelope">
+
+                        <div class="envelope-back"></div>
+
+                        <div class="letter-paper">
+
+                            <div class="letter-content">
+
+                                <span class="letter-decoration">✦</span>
+
+                                <h3>Happy New Year!</h3>
+
+                                <p>
+                                    Dear <span id="letterName">Friend</span>,
+                                </p>
+
+                                <p>
+                                    May 2027 be a year of exciting
+                                    possibilities, meaningful progress
+                                    and beautiful experiences.
+                                </p>
+
+                                <p>
+                                    Stay positive, keep growing
+                                    and never stop aiming higher.
+                                </p>
+
+                               
+
+                                <div class="letter-signature">
+                                    Best wishes from;<br>
+                                    Nicholas
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="envelope-front"></div>
+
+                        <div class="envelope-flap"></div>
+
+                        <div class="envelope-heart">✦</div>
+
+                    </div>
+
+                </div>
+
+                <button id="openLetterBtn" class="letter-button">
+                    💌 Open Your New Year Note
+                </button>
+
+                <p class="letter-hint">
+                    Click to open your special message.
+                </p>
+
+            </section>
+
+            <!-- MUSIC CONTROL -->
+            <div class="music-section">
+
+                <button id="musicBtn" class="music-button">
+                    <span id="musicIcon">♫</span>
+                    <span id="musicText">Pause Music</span>
+                </button>
+
+                <p id="musicStatus" class="music-status">
+                    Enjoy the celebration music.
+                </p>
+
+            </div>
+
+            <!-- CLOSING SIGNATURE -->
+            <footer class="celebration-footer">
+
+                <div class="footer-line"></div>
+
+                <p class="footer-main">
+                    Wishing You a Wonderful<br>
+                    <span>Happy New Year 2027!</span>
+                </p>
+
+                <p class="footer-main">
+                    From:
+                    <span>NICHOLAS!</span>
+                </p>
+
+                <p class="footer-signature">
+                    With best wishes From: <strong>Nicholas</strong>
+                </p>
+
+                <p class="footer-year">
+                    Here's to new beginnings and brighter days. ✨
+                </p>
+
+            </footer>
+
+        </section>
+
+    </main>
+
+
+    <!-- BACKGROUND MUSIC -->
+    <audio id="celebrationMusic" loop preload="auto">
+        <source src="assets/music/celebration.mp3" type="audio/mpeg">
+        Your browser does not support audio playback.
+    </audio>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
